@@ -8,10 +8,10 @@
 			<p class="header__name">Your Name</p>
 
 			<nav class="header__menu">
-				<a href="" class="header__link active">Blog</a>
-				<a href="" class="header__link">Projects</a>
-				<a href="" class="header__link">About</a>
-				<a href="" class="header__link">Newsletter</a>
+				<a href="/" class="header__link active">Blog</a>
+				<a href="/projects" class="header__link">Projects</a>
+				<a href="/about" class="header__link">About</a>
+				<a href="/newsletter" class="header__link">Newsletter</a>
 			</nav>
 
 			<div class="header__buttons">
@@ -46,15 +46,12 @@
 				</button>
 			</div>
 		</div>
-
-		<h1 class="header__title">The blog</h1>
 	</div>
 </header>
 
 <style lang="scss">
 	.header {
 		padding: rem(30) 0;
-		margin-bottom: rem(60);
 
 		/* .header__container */
 		&__container {
@@ -123,37 +120,6 @@
 			// 	width: rem(24);
 			// 	height: rem(24);
 			// }
-		}
-		/* .header__title */
-		&__title {
-			font-size: rem(244);
-			font-weight: 700;
-			text-transform: uppercase;
-			text-align: center;
-
-			// position: relative;
-
-			&:before,
-			&:after {
-				content: '';
-				// position: absolute;
-				// left: 0;
-				// bottom: 0;
-				// z-index: 1;
-
-				display: block;
-				width: 100%;
-				height: rem(2);
-				background-color: var(--color);
-				transition: width 0.3s ease 0s;
-			}
-
-			&:before {
-				margin-bottom: rem(25);
-			}
-			&:after {
-				margin-top: rem(25);
-			}
 		}
 	}
 </style>
